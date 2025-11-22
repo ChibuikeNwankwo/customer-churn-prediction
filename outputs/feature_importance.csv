@@ -1,0 +1,34 @@
+Feature,Coefficient
+ServiceCount,7.361791168743603
+StreamingMovies_Yes,2.2500271239726195
+StreamingTV_Yes,2.233085340237274
+DeviceProtection_Yes,1.9884274518423872
+OnlineBackup_Yes,1.8922988982669042
+TechSupport_Yes,1.6907619255475619
+OnlineSecurity_Yes,1.6395193222300326
+tenure,1.2038873760500568
+MonthlyCharges,1.0525630240091115
+InternetService_No,1.0117760329945888
+TechSupport_No internet service,1.0117760329945888
+DeviceProtection_No internet service,1.0117760329945888
+OnlineBackup_No internet service,1.0117760329945888
+OnlineSecurity_No internet service,1.0117760329945888
+StreamingTV_No internet service,1.0117760329945888
+StreamingMovies_No internet service,1.0117760329945888
+TotalCharges,0.9148758342250183
+InternetService_Fiber optic,0.8238755995307279
+PhoneService,0.5843146618290391
+MultipleLines_No phone service,0.5843146618290391
+ChargeToTenureRatio,0.5256279775197726
+Contract_Two year,0.4989945123688419
+PaymentMethod_Electronic check,0.4251687746638985
+MultipleLines_Yes,0.3164486406949354
+PaymentMethod_Mailed check,0.2560530005624589
+Contract_One year,0.24421059824629926
+Dependents,0.2045588404578307
+PaymentMethod_Credit card (automatic),0.1866474067086328
+AvgMonthlyCharges,0.12534154154757504
+PaperlessBilling,0.09146100562205818
+gender,0.06447340232933965
+Partner,0.042732852520408135
+SeniorCitizen,0.022711240943332725
